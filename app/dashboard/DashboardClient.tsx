@@ -39,7 +39,7 @@ export default function DashboardClient({ user }: DashboardClientProps) {
               My Bookmarks
             </h1>
             <p className="text-gray-400">
-              Welcome back, {user.email}
+              Welcome back, {user.user_metadata?.full_name || user.email}
             </p>
           </div>
           <button
